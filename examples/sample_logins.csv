@@ -1,0 +1,125 @@
+timestamp,username,ip,device_id,success,city,latitude,longitude
+2026-12-15T08:05:00+00:00,bruno.lima,187.10.20.31,bruno-desktop,true,Rio de Janeiro,-22.9068,-43.1729
+2026-12-15T08:37:00+00:00,bruno.lima,187.10.20.31,bruno-desktop,true,Rio de Janeiro,-22.9068,-43.1729
+2026-12-15T09:01:00+00:00,ana.souza,187.10.20.30,ana-laptop,true,Niterói,-22.8833,-43.1036
+2026-12-15T09:43:00+00:00,ana.souza,187.10.20.30,ana-laptop,true,Niterói,-22.8833,-43.1036
+2026-12-15T10:14:00+00:00,ana.souza,187.10.20.30,ana-laptop,true,Niterói,-22.8833,-43.1036
+2026-12-15T10:28:00+00:00,diego.reis,201.55.10.41,diego-notebook,true,Belo Horizonte,-19.9167,-43.9345
+2026-12-15T12:38:00+00:00,bruno.lima,187.10.20.31,bruno-desktop,false,Rio de Janeiro,-22.9068,-43.1729
+2026-12-15T12:48:00+00:00,fabio.nunes,177.90.5.61,fabio-desktop,true,Rio de Janeiro,-22.9068,-43.1729
+2026-12-15T13:27:00+00:00,elisa.prado,177.90.5.60,elisa-laptop,true,Curitiba,-25.4284,-49.2733
+2026-12-15T15:41:00+00:00,carla.melo,201.55.10.40,carla-laptop,true,São Paulo,-23.5505,-46.6333
+2026-12-15T15:55:00+00:00,diego.reis,201.55.10.41,diego-notebook,false,Belo Horizonte,-19.9167,-43.9345
+2026-12-16T08:24:00+00:00,elisa.prado,177.90.5.60,elisa-laptop,true,Curitiba,-25.4284,-49.2733
+2026-12-16T08:54:00+00:00,elisa.prado,177.90.5.60,elisa-laptop,true,Curitiba,-25.4284,-49.2733
+2026-12-16T09:42:00+00:00,diego.reis,201.55.10.41,diego-notebook,true,Belo Horizonte,-19.9167,-43.9345
+2026-12-16T10:35:00+00:00,carla.melo,201.55.10.40,carla-laptop,true,São Paulo,-23.5505,-46.6333
+2026-12-16T12:06:00+00:00,ana.souza,187.10.20.30,ana-laptop,true,Niterói,-22.8833,-43.1036
+2026-12-16T12:16:00+00:00,bruno.lima,187.10.20.31,bruno-desktop,true,Rio de Janeiro,-22.9068,-43.1729
+2026-12-16T13:12:00+00:00,diego.reis,201.55.10.41,diego-notebook,true,Belo Horizonte,-19.9167,-43.9345
+2026-12-16T13:13:00+00:00,fabio.nunes,177.90.5.61,fabio-desktop,true,Rio de Janeiro,-22.9068,-43.1729
+2026-12-16T13:29:00+00:00,bruno.lima,187.10.20.31,bruno-desktop,true,Rio de Janeiro,-22.9068,-43.1729
+2026-12-16T15:39:00+00:00,carla.melo,201.55.10.40,carla-laptop,true,São Paulo,-23.5505,-46.6333
+2026-12-16T16:59:00+00:00,fabio.nunes,177.90.5.61,fabio-desktop,true,Rio de Janeiro,-22.9068,-43.1729
+2026-12-16T17:23:00+00:00,fabio.nunes,177.90.5.61,fabio-desktop,true,Rio de Janeiro,-22.9068,-43.1729
+2026-12-17T09:10:00+00:00,bruno.lima,187.10.20.31,bruno-desktop,true,Rio de Janeiro,-22.9068,-43.1729
+2026-12-17T10:59:00+00:00,bruno.lima,187.10.20.31,bruno-desktop,true,Rio de Janeiro,-22.9068,-43.1729
+2026-12-17T11:52:00+00:00,carla.melo,201.55.10.40,carla-laptop,false,São Paulo,-23.5505,-46.6333
+2026-12-17T12:14:00+00:00,bruno.lima,187.10.20.31,bruno-desktop,true,Rio de Janeiro,-22.9068,-43.1729
+2026-12-17T12:17:00+00:00,diego.reis,201.55.10.41,diego-notebook,true,Belo Horizonte,-19.9167,-43.9345
+2026-12-17T12:47:00+00:00,fabio.nunes,177.90.5.61,fabio-desktop,true,Rio de Janeiro,-22.9068,-43.1729
+2026-12-17T13:31:00+00:00,elisa.prado,177.90.5.60,elisa-laptop,true,Curitiba,-25.4284,-49.2733
+2026-12-17T13:40:00+00:00,ana.souza,187.10.20.30,ana-laptop,true,Niterói,-22.8833,-43.1036
+2026-12-17T13:47:00+00:00,fabio.nunes,177.90.5.61,fabio-desktop,true,Rio de Janeiro,-22.9068,-43.1729
+2026-12-17T13:56:00+00:00,diego.reis,201.55.10.41,diego-notebook,true,Belo Horizonte,-19.9167,-43.9345
+2026-12-17T14:09:00+00:00,fabio.nunes,177.90.5.61,fabio-desktop,true,Rio de Janeiro,-22.9068,-43.1729
+2026-12-18T08:18:00+00:00,elisa.prado,177.90.5.60,elisa-laptop,true,Curitiba,-25.4284,-49.2733
+2026-12-18T09:43:00+00:00,diego.reis,201.55.10.41,diego-notebook,true,Belo Horizonte,-19.9167,-43.9345
+2026-12-18T10:32:00+00:00,ana.souza,187.10.20.30,ana-laptop,true,Niterói,-22.8833,-43.1036
+2026-12-18T11:00:00+00:00,elisa.prado,177.90.5.60,elisa-laptop,true,Curitiba,-25.4284,-49.2733
+2026-12-18T12:23:00+00:00,ana.souza,187.10.20.30,ana-laptop,true,Niterói,-22.8833,-43.1036
+2026-12-18T13:10:00+00:00,bruno.lima,187.10.20.31,bruno-desktop,true,Rio de Janeiro,-22.9068,-43.1729
+2026-12-18T13:32:00+00:00,fabio.nunes,177.90.5.61,fabio-desktop,true,Rio de Janeiro,-22.9068,-43.1729
+2026-12-18T14:04:00+00:00,carla.melo,201.55.10.40,carla-laptop,true,São Paulo,-23.5505,-46.6333
+2026-12-18T14:29:00+00:00,carla.melo,201.55.10.40,carla-laptop,true,São Paulo,-23.5505,-46.6333
+2026-12-18T15:00:00+00:00,diego.reis,201.55.10.41,diego-notebook,true,Belo Horizonte,-19.9167,-43.9345
+2026-12-18T15:03:00+00:00,ana.souza,187.10.20.30,ana-laptop,true,Niterói,-22.8833,-43.1036
+2026-12-18T15:17:00+00:00,diego.reis,201.55.10.41,diego-notebook,true,Belo Horizonte,-19.9167,-43.9345
+2026-12-18T15:58:00+00:00,fabio.nunes,177.90.5.61,fabio-desktop,true,Rio de Janeiro,-22.9068,-43.1729
+2026-12-18T16:19:00+00:00,fabio.nunes,177.90.5.61,fabio-desktop,true,Rio de Janeiro,-22.9068,-43.1729
+2026-12-19T10:03:00+00:00,diego.reis,201.55.10.41,diego-notebook,true,Belo Horizonte,-19.9167,-43.9345
+2026-12-19T12:20:00+00:00,bruno.lima,187.10.20.31,bruno-desktop,true,Rio de Janeiro,-22.9068,-43.1729
+2026-12-19T12:49:00+00:00,elisa.prado,177.90.5.60,elisa-laptop,true,Curitiba,-25.4284,-49.2733
+2026-12-19T12:56:00+00:00,carla.melo,201.55.10.40,carla-laptop,true,São Paulo,-23.5505,-46.6333
+2026-12-19T12:59:00+00:00,fabio.nunes,177.90.5.61,fabio-desktop,true,Rio de Janeiro,-22.9068,-43.1729
+2026-12-19T13:05:00+00:00,diego.reis,201.55.10.41,diego-notebook,true,Belo Horizonte,-19.9167,-43.9345
+2026-12-19T13:12:00+00:00,ana.souza,187.10.20.30,ana-laptop,true,Niterói,-22.8833,-43.1036
+2026-12-19T14:04:00+00:00,elisa.prado,177.90.5.60,elisa-laptop,true,Curitiba,-25.4284,-49.2733
+2026-12-19T14:35:00+00:00,fabio.nunes,177.90.5.61,fabio-desktop,true,Rio de Janeiro,-22.9068,-43.1729
+2026-12-19T15:10:00+00:00,ana.souza,187.10.20.30,ana-laptop,true,Niterói,-22.8833,-43.1036
+2026-12-19T15:55:00+00:00,fabio.nunes,177.90.5.61,fabio-desktop,true,Rio de Janeiro,-22.9068,-43.1729
+2026-12-19T15:59:00+00:00,ana.souza,187.10.20.30,ana-laptop,true,Niterói,-22.8833,-43.1036
+2026-12-20T09:04:00+00:00,diego.reis,201.55.10.41,diego-notebook,true,Belo Horizonte,-19.9167,-43.9345
+2026-12-20T09:04:00+00:00,elisa.prado,177.90.5.60,elisa-laptop,true,Curitiba,-25.4284,-49.2733
+2026-12-20T09:14:00+00:00,bruno.lima,187.10.20.31,bruno-desktop,true,Rio de Janeiro,-22.9068,-43.1729
+2026-12-20T11:32:00+00:00,fabio.nunes,177.90.5.61,fabio-desktop,true,Rio de Janeiro,-22.9068,-43.1729
+2026-12-20T12:42:00+00:00,ana.souza,187.10.20.30,ana-laptop,true,Niterói,-22.8833,-43.1036
+2026-12-20T12:57:00+00:00,ana.souza,187.10.20.30,ana-laptop,true,Niterói,-22.8833,-43.1036
+2026-12-20T14:12:00+00:00,ana.souza,187.10.20.30,ana-laptop,true,Niterói,-22.8833,-43.1036
+2026-12-20T14:35:00+00:00,carla.melo,201.55.10.40,carla-laptop,true,São Paulo,-23.5505,-46.6333
+2026-12-20T16:31:00+00:00,fabio.nunes,177.90.5.61,fabio-desktop,true,Rio de Janeiro,-22.9068,-43.1729
+2026-12-21T03:00:00+00:00,ana.souza,45.155.204.10,unknown-device,false,São Paulo,-23.5505,-46.6333
+2026-12-21T03:00:30+00:00,ana.souza,45.155.204.10,unknown-device,false,São Paulo,-23.5505,-46.6333
+2026-12-21T03:01:00+00:00,ana.souza,45.155.204.10,unknown-device,false,São Paulo,-23.5505,-46.6333
+2026-12-21T03:01:30+00:00,ana.souza,45.155.204.10,unknown-device,false,São Paulo,-23.5505,-46.6333
+2026-12-21T03:02:00+00:00,ana.souza,45.155.204.10,unknown-device,false,São Paulo,-23.5505,-46.6333
+2026-12-21T03:02:30+00:00,ana.souza,45.155.204.10,unknown-device,false,São Paulo,-23.5505,-46.6333
+2026-12-21T03:03:00+00:00,ana.souza,45.155.204.10,unknown-device,false,São Paulo,-23.5505,-46.6333
+2026-12-21T03:03:30+00:00,ana.souza,45.155.204.10,unknown-device,false,São Paulo,-23.5505,-46.6333
+2026-12-21T03:04:00+00:00,ana.souza,45.155.204.10,unknown-device,false,São Paulo,-23.5505,-46.6333
+2026-12-21T03:04:30+00:00,ana.souza,45.155.204.10,unknown-device,false,São Paulo,-23.5505,-46.6333
+2026-12-21T03:05:00+00:00,ana.souza,45.155.204.10,unknown-device,false,São Paulo,-23.5505,-46.6333
+2026-12-21T03:05:30+00:00,ana.souza,45.155.204.10,unknown-device,false,São Paulo,-23.5505,-46.6333
+2026-12-21T03:06:00+00:00,ana.souza,45.155.204.10,unknown-device,false,São Paulo,-23.5505,-46.6333
+2026-12-21T03:06:30+00:00,ana.souza,45.155.204.10,unknown-device,false,São Paulo,-23.5505,-46.6333
+2026-12-21T03:07:00+00:00,ana.souza,45.155.204.10,unknown-device,false,São Paulo,-23.5505,-46.6333
+2026-12-21T03:07:30+00:00,ana.souza,45.155.204.10,unknown-device,false,São Paulo,-23.5505,-46.6333
+2026-12-21T03:08:00+00:00,ana.souza,45.155.204.10,unknown-device,false,São Paulo,-23.5505,-46.6333
+2026-12-21T03:08:30+00:00,ana.souza,45.155.204.10,unknown-device,false,São Paulo,-23.5505,-46.6333
+2026-12-21T03:09:00+00:00,ana.souza,45.155.204.10,unknown-device,false,São Paulo,-23.5505,-46.6333
+2026-12-21T03:09:30+00:00,ana.souza,45.155.204.10,unknown-device,false,São Paulo,-23.5505,-46.6333
+2026-12-21T03:10:00+00:00,ana.souza,45.155.204.10,unknown-device,false,São Paulo,-23.5505,-46.6333
+2026-12-21T03:10:30+00:00,ana.souza,45.155.204.10,unknown-device,false,São Paulo,-23.5505,-46.6333
+2026-12-21T03:11:00+00:00,ana.souza,45.155.204.10,unknown-device,false,São Paulo,-23.5505,-46.6333
+2026-12-21T03:11:30+00:00,ana.souza,45.155.204.10,unknown-device,false,São Paulo,-23.5505,-46.6333
+2026-12-21T03:12:00+00:00,ana.souza,45.155.204.10,unknown-device,false,São Paulo,-23.5505,-46.6333
+2026-12-21T04:00:00+00:00,ana.souza,91.240.118.77,unknown-device,false,Curitiba,-25.4284,-49.2733
+2026-12-21T04:00:20+00:00,ana.souza,91.240.118.77,unknown-device,false,Curitiba,-25.4284,-49.2733
+2026-12-21T04:00:40+00:00,ana.souza,91.240.118.77,unknown-device,false,Curitiba,-25.4284,-49.2733
+2026-12-21T04:01:00+00:00,bruno.lima,91.240.118.77,unknown-device,false,Curitiba,-25.4284,-49.2733
+2026-12-21T04:01:20+00:00,bruno.lima,91.240.118.77,unknown-device,false,Curitiba,-25.4284,-49.2733
+2026-12-21T04:01:40+00:00,bruno.lima,91.240.118.77,unknown-device,false,Curitiba,-25.4284,-49.2733
+2026-12-21T04:02:00+00:00,carla.melo,91.240.118.77,unknown-device,false,Curitiba,-25.4284,-49.2733
+2026-12-21T04:02:20+00:00,carla.melo,91.240.118.77,unknown-device,false,Curitiba,-25.4284,-49.2733
+2026-12-21T04:02:40+00:00,carla.melo,91.240.118.77,unknown-device,false,Curitiba,-25.4284,-49.2733
+2026-12-21T04:03:00+00:00,diego.reis,91.240.118.77,unknown-device,false,Curitiba,-25.4284,-49.2733
+2026-12-21T04:03:20+00:00,diego.reis,91.240.118.77,unknown-device,false,Curitiba,-25.4284,-49.2733
+2026-12-21T04:03:40+00:00,diego.reis,91.240.118.77,unknown-device,false,Curitiba,-25.4284,-49.2733
+2026-12-21T04:04:00+00:00,elisa.prado,91.240.118.77,unknown-device,false,Curitiba,-25.4284,-49.2733
+2026-12-21T04:04:20+00:00,elisa.prado,91.240.118.77,unknown-device,false,Curitiba,-25.4284,-49.2733
+2026-12-21T04:04:40+00:00,elisa.prado,91.240.118.77,unknown-device,false,Curitiba,-25.4284,-49.2733
+2026-12-21T04:05:00+00:00,fabio.nunes,91.240.118.77,unknown-device,false,Curitiba,-25.4284,-49.2733
+2026-12-21T04:05:20+00:00,fabio.nunes,91.240.118.77,unknown-device,false,Curitiba,-25.4284,-49.2733
+2026-12-21T04:05:40+00:00,fabio.nunes,91.240.118.77,unknown-device,false,Curitiba,-25.4284,-49.2733
+2026-12-21T08:42:00+00:00,bruno.lima,187.10.20.31,bruno-desktop,true,Rio de Janeiro,-22.9068,-43.1729
+2026-12-21T09:03:00+00:00,diego.reis,201.55.10.41,diego-notebook,true,Belo Horizonte,-19.9167,-43.9345
+2026-12-21T09:27:00+00:00,elisa.prado,177.90.5.60,elisa-laptop,true,Curitiba,-25.4284,-49.2733
+2026-12-21T10:12:00+00:00,diego.reis,201.55.10.41,diego-notebook,true,Belo Horizonte,-19.9167,-43.9345
+2026-12-21T10:43:00+00:00,carla.melo,201.55.10.40,carla-laptop,true,São Paulo,-23.5505,-46.6333
+2026-12-21T11:15:00+00:00,bruno.lima,187.10.20.31,bruno-desktop,true,Rio de Janeiro,-22.9068,-43.1729
+2026-12-21T11:15:00+00:00,elisa.prado,177.90.5.60,elisa-laptop,true,Curitiba,-25.4284,-49.2733
+2026-12-21T11:51:00+00:00,diego.reis,201.55.10.41,diego-notebook,true,Belo Horizonte,-19.9167,-43.9345
+2026-12-21T13:29:00+00:00,carla.melo,201.55.10.40,carla-laptop,true,São Paulo,-23.5505,-46.6333
+2026-12-21T14:26:00+00:00,bruno.lima,187.10.20.31,bruno-desktop,true,Rio de Janeiro,-22.9068,-43.1729
+2026-12-21T14:51:00+00:00,fabio.nunes,177.90.5.61,fabio-desktop,true,Rio de Janeiro,-22.9068,-43.1729
+2026-12-21T14:59:00+00:00,ana.souza,187.10.20.30,ana-laptop,true,Niterói,-22.8833,-43.1036
